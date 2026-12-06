@@ -1,0 +1,1 @@
+[Dawid Olko](https://dawidolko.pl) · Licence: [MIT, third-party templates keep their own licences](https://github.com/dawidolko/Website-Templates/blob/master/LICENSE) · Support: [GitHub Sponsors](https://github.com/sponsors/dawidolko) · [Buy Coffee](https://buycoffee.to/dawidolko)
