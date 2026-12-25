@@ -1,5 +1,7 @@
 # Website Templates
 
+![Website Templates: a picture of the project above a band with its logo, its name and templateswebsite.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Website-Templates/images/banner.jpg)
+
 A collection of 170 free static HTML templates (portfolios, business sites, blogs, shops, agencies, restaurants, education, health, real estate, photography and one-page landings), each in its own folder with its own markup, styles, scripts and images. The whole repository is published on GitHub Pages, so every template can be opened live before it is downloaded.
 
 Live site: [templateswebsite.dawidolko.pl](https://templateswebsite.dawidolko.pl/). Each template is at `https://templateswebsite.dawidolko.pl/<folder-name>/`; the full list with links is in the [README](https://github.com/dawidolko/Website-Templates/blob/master/README.md).
@@ -10,6 +12,8 @@ Live site: [templateswebsite.dawidolko.pl](https://templateswebsite.dawidolko.pl
 - Portfolios, business sites, blogs, shops, agencies, restaurants, education, health, real estate, photography and one-page landings
 - Plain HTML, CSS and JavaScript, with nothing to install or build
 - Every template stands alone in its folder
+
+![Website Templates on a desktop screen](https://raw.githubusercontent.com/dawidolko/Website-Templates/master/docs/readme/desktop.webp)
 
 ## Licences
 
